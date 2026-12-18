@@ -7,3 +7,11 @@ Debug/
 Release/
 debug/
 release/
+.vs/
+test/*.exe
+test/*.obj
+test/*.pdb
+test/*.log
+test/*.err
+test/snap.jpg
+test_result.png

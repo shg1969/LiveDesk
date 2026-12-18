@@ -1,7 +1,9 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 9.00
-# Visual Studio 2005
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LiveDesk", "LiveDesk\LiveDesk.vcproj", "{2DC0CCBE-525B-48C1-9678-3B7DD8BDC6FD}"
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LiveDesk", "LiveDesk\LiveDesk.vcxproj", "{2DC0CCBE-525B-48C1-9678-3B7DD8BDC6FD}"
 	ProjectSection(ProjectDependencies) = postProject
 		{04EC923C-04F7-4609-9156-A46DB940F6BF} = {04EC923C-04F7-4609-9156-A46DB940F6BF}
 		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F} = {B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}
@@ -10,15 +12,15 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LiveDesk", "LiveDesk\LiveDe
 		{12CE63C5-0C91-4196-8EDF-8AB731F64AC4} = {12CE63C5-0C91-4196-8EDF-8AB731F64AC4}
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LibRTSP", "LibRTSP\LibRTSP.vcproj", "{14CD77DB-F451-4C13-BCF4-B93A786091D0}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "avkcp", "avkcp\avkcp.vcxproj", "{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Mp4Recorder", "Mp4Recorder\Mp4Recorder.vcproj", "{8E22D8E2-28F4-4C20-A476-C2B2A003D214}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ffrdp", "ffrdp\ffrdp.vcxproj", "{04EC923C-04F7-4609-9156-A46DB940F6BF}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RtmpPusher", "RtmpPusher\RtmpPusher.vcproj", "{12CE63C5-0C91-4196-8EDF-8AB731F64AC4}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LibRTSP", "LibRTSP\LibRTSP.vcxproj", "{14CD77DB-F451-4C13-BCF4-B93A786091D0}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "avkcp", "avkcp\avkcp.vcproj", "{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Mp4Recorder", "Mp4Recorder\Mp4Recorder.vcxproj", "{8E22D8E2-28F4-4C20-A476-C2B2A003D214}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ffrdp", "ffrdp\ffrdp.vcproj", "{04EC923C-04F7-4609-9156-A46DB940F6BF}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RtmpPusher", "RtmpPusher\RtmpPusher.vcxproj", "{12CE63C5-0C91-4196-8EDF-8AB731F64AC4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -30,6 +32,14 @@ Global
 		{2DC0CCBE-525B-48C1-9678-3B7DD8BDC6FD}.Debug|Win32.Build.0 = Debug|Win32
 		{2DC0CCBE-525B-48C1-9678-3B7DD8BDC6FD}.Release|Win32.ActiveCfg = Release|Win32
 		{2DC0CCBE-525B-48C1-9678-3B7DD8BDC6FD}.Release|Win32.Build.0 = Release|Win32
+		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Debug|Win32.ActiveCfg = Debug|Win32
+		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Debug|Win32.Build.0 = Debug|Win32
+		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Release|Win32.ActiveCfg = Release|Win32
+		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Release|Win32.Build.0 = Release|Win32
+		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Debug|Win32.ActiveCfg = Debug|Win32
+		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Debug|Win32.Build.0 = Debug|Win32
+		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Release|Win32.ActiveCfg = Release|Win32
+		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Release|Win32.Build.0 = Release|Win32
 		{14CD77DB-F451-4C13-BCF4-B93A786091D0}.Debug|Win32.ActiveCfg = Debug|Win32
 		{14CD77DB-F451-4C13-BCF4-B93A786091D0}.Debug|Win32.Build.0 = Debug|Win32
 		{14CD77DB-F451-4C13-BCF4-B93A786091D0}.Release|Win32.ActiveCfg = Release|Win32
@@ -42,14 +52,6 @@ Global
 		{12CE63C5-0C91-4196-8EDF-8AB731F64AC4}.Debug|Win32.Build.0 = Debug|Win32
 		{12CE63C5-0C91-4196-8EDF-8AB731F64AC4}.Release|Win32.ActiveCfg = Release|Win32
 		{12CE63C5-0C91-4196-8EDF-8AB731F64AC4}.Release|Win32.Build.0 = Release|Win32
-		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Debug|Win32.ActiveCfg = Debug|Win32
-		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Debug|Win32.Build.0 = Debug|Win32
-		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Release|Win32.ActiveCfg = Release|Win32
-		{B00D0B5C-2CDF-4E45-A910-C79D4BFBB00F}.Release|Win32.Build.0 = Release|Win32
-		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Debug|Win32.ActiveCfg = Debug|Win32
-		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Debug|Win32.Build.0 = Debug|Win32
-		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Release|Win32.ActiveCfg = Release|Win32
-		{04EC923C-04F7-4609-9156-A46DB940F6BF}.Release|Win32.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
